@@ -54,6 +54,6 @@ In this project, we built a model that classifies IMDB movie reviews as **Positi
 ## 🚀 How to Run
 
 1. **Clone the Repository**
-   git clone https://github.com/your-username/IMDB-Reviews-Sentiment-Prediction.git
+   git clone https://github.com/simrankaur2006/IMDB-Reviews-Sentiment-Analysis.git
    cd IMDB-Reviews-Sentiment-Prediction
 
